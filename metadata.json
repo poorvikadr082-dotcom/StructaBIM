@@ -1,0 +1,6 @@
+{
+  "name": "StrataBIM Studio — Architectural, Structural & Coordination BIM Platform",
+  "description": "Independent AI-powered Architectural BIM and Structural BIM platforms connected through a real-time 3D IFC Model Coordination and Clash Resolution workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
